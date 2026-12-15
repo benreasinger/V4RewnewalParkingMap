@@ -401,9 +401,8 @@
         <div class="drawer-brand">RENEWAL</div>
         <a href="${roleHome()}">☷ &nbsp; My workspace</a>
         ${currentRole === "wrapper" ? `<a href="${pageFile("giftWrap.html")}">🎁 &nbsp; Gift wrap tracker</a>` : ""}
-        ${currentRole === "admin" ? `<a href="#admin-top" onclick="Renewal.toggleDrawer(false)">⌂ &nbsp; Overview</a><a href="#admin-parking" onclick="Renewal.toggleDrawer(false)">▦ &nbsp; Parking master</a><a href="#admin-wrap" onclick="Renewal.toggleDrawer(false)">♢ &nbsp; Gift wrap tracker</a><a href="#admin-analytics" onclick="Renewal.toggleDrawer(false)">▤ &nbsp; Analytics</a><a href="#admin-history" onclick="Renewal.toggleDrawer(false)">◷ &nbsp; Vehicle history</a><a href="#admin-people" onclick="Renewal.toggleDrawer(false)">♙ &nbsp; Users &amp; roles</a><a href="#admin-events" onclick="Renewal.toggleDrawer(false)">⚙ &nbsp; Events</a>` : ""}
+        ${currentRole === "admin" ? `<a href="#admin-top" onclick="Renewal.toggleDrawer(false)">⌂ &nbsp; Overview</a><a href="#admin-parking" onclick="Renewal.toggleDrawer(false)">▦ &nbsp; Parking master</a><a href="#admin-wrap" onclick="Renewal.toggleDrawer(false)">♢ &nbsp; Gift wrap tracker</a><a href="#admin-analytics" onclick="Renewal.toggleDrawer(false)">▤ &nbsp; Analytics</a><a href="#admin-history" onclick="Renewal.toggleDrawer(false)">◷ &nbsp; Vehicle history</a><a href="#admin-people" onclick="Renewal.toggleDrawer(false)">♙ &nbsp; Users &amp; roles</a><a href="#admin-events" onclick="Renewal.toggleDrawer(false)">⚙ &nbsp; Events</a>    <a href="${rootPrefix}roles.html">♙ &nbsp; Change role</a>` : ""}
         ${currentRole !== "admin" ? `<a href="${pageFile("map.html")}">⌖ &nbsp; Parking lot map</a><a href="${pageFile("help.html")}">? &nbsp; Help and app guide</a><a href="${rootPrefix}roles.html">♙ &nbsp; Change role</a>` : ""}
-        <a href="${rootPrefix}roles.html">♙ &nbsp; Change role</a>
         <button onclick="Renewal.signOut()">↪ &nbsp; Sign out</button>
         <div class="drawer-user">${esc(userLabel)}<br><strong>${esc(APP.roleLabels[currentRole] || "Volunteer")}</strong></div>
       </nav></div>
